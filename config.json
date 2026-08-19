@@ -1,0 +1,8 @@
+{
+  "botName": "MrDarkAstaMikaelson-DPK",
+  "signalApiUrl": "https://ton-signal-api-url.com",
+  "botNumber": "+50939316621",
+  "prefix": "!",
+  "admins": ["+50939316621"],
+  "pollIntervalMs": 2000
+}
