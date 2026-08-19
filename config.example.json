@@ -1,0 +1,10 @@
+{
+  "botName": "MrDarkAstaMikaelson-DPK",
+  "signalApiUrl": "http://localhost:8080",
+  "botNumber": "+50939316621",
+  "prefix": "!",
+  "admins": [
+    "+50939316621"
+  ],
+  "pollIntervalMs": 2000
+}
